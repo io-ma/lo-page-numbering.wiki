@@ -10,7 +10,7 @@
 ## Maximum Line Length
 * Limit all lines to a maximum of 79 characters.
 * For flowing long blocks of text with fewer structural restrictions (docstrings or comments), the line length should be limited to 72 characters.
-### Reference:[PEP-8 Maximum Line Length](https://www.python.org/dev/peps/pep-0008/?#maximum-line-length)
+### Reference: [PEP-8 Maximum Line Length](https://www.python.org/dev/peps/pep-0008/?#maximum-line-length)
 ## Blank lines
 * Surround top-level function and class definitions with two blank lines.
 * Method definitions inside a class are surrounded by a single blank line.
