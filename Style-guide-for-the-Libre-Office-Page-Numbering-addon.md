@@ -66,4 +66,14 @@ Reference: [PEP-8 Comments](https://www.python.org/dev/peps/pep-0008/?#comments)
 * For one liner docstrings, please keep the closing """ on the same line.
 ### Reference: [PEP-8 Documentation strings](https://www.python.org/dev/peps/pep-0008/?#documentation-strings)
 # Naming Conventions
+## Names to avoid
+* Never use the characters 'l' (lowercase letter el), 'O' (uppercase letter oh), or 'I' (uppercase letter eye) as single character variable names.
+* In some fonts, these characters are indistinguishable from the numerals one and zero. When tempted to use 'l', use 'L' instead.
+## Package and Modules Names
+## Class Names
+## Type Variable Names
+## Global Variable Names
+## Function and method arguments
+## Method Names and Instance Variables
+## Constants 
 ### Reference: [PEP-8 Naming Conventions](https://www.python.org/dev/peps/pep-0008/?#naming-conventions)
