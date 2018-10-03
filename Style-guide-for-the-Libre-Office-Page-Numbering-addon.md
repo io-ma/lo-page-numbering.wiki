@@ -18,7 +18,7 @@
 * Surround top-level function and class definitions with two blank lines.
 * Method definitions inside a class are surrounded by a single blank line.
 * Extra blank lines may be used (sparingly) to separate groups of related functions. Blank lines may be omitted between a bunch of related one-liners (e.g. a set of dummy implementations).
-### Reference: [PEP-8 Blank Lines](https://www.python.org/dev/peps/pep-0008/?#id21)
+### Reference: [PEP-8 Blank Lines](https://www.python.org/dev/peps/pep-0008/?#blank-lines)
 ## Imports
 * Imports should usually be on separate lines.
 * Imports are always put at the top of the file, just after any module comments and docstrings, and before module globals and constants.
@@ -52,4 +52,17 @@ Avoid extraneous whitespace in the following situations:
     Yes: `if x == 4: print x, y; x, y = y, x`  
     No:  `if x == 4 : print x , y ; x , y = y , x`
 ### Reference: [PEP-8 Whitespace in Expressions and Statements](https://www.python.org/dev/peps/pep-0008/?#whitespace-in-expressions-and-statements)
+# Comments
 
+***
+
+* Comments should be complete sentences. The first word should be capitalized, unless it is an identifier that begins with a lower case letter (never alter the case of identifiers!).
+* Block comments generally consist of one or more paragraphs built out of complete sentences, with each sentence ending in a period.
+* You should use two spaces after a sentence-ending period in multi- sentence comments, except after the final sentence.
+## Block comments
+* Block comments generally apply to some (or all) code that follows them, and are indented to the same level as that code. Each line of a block comment starts with a # and a single space (unless it is indented text inside the comment).
+* Paragraphs inside a block comment are separated by a line containing a single #.
+## Inline comments
+* An inline comment is a comment on the same line as a statement. Inline comments should be separated by at least two spaces from the statement. They should start with a # and a single space.
+Reference: [PEP-8 Comments](https://www.python.org/dev/peps/pep-0008/?#comments)
+## Documentation strings
