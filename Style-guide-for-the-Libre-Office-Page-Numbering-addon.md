@@ -1,7 +1,5 @@
 # Code Layout
 
-***
-
 ## Indentation
 * Use 4 spaces per indentation level.
 * Continuation lines should align wrapped elements.
@@ -29,13 +27,9 @@
 ### Reference: [PEP-8 Imports](https://www.python.org/dev/peps/pep-0008/?#imports)
 # String Quotes
 
-***
-
 * Please use double-quoted strings
 ### Reference: [PEP-8 String Quotes](https://www.python.org/dev/peps/pep-0008/?#string-quotes)
 # Whitespace in Expressions and Statements
-
-***
 
 Avoid extraneous whitespace in the following situations:
 
@@ -54,8 +48,6 @@ Avoid extraneous whitespace in the following situations:
 ### Reference: [PEP-8 Whitespace in Expressions and Statements](https://www.python.org/dev/peps/pep-0008/?#whitespace-in-expressions-and-statements)
 # Comments
 
-***
-
 * Comments should be complete sentences. The first word should be capitalized, unless it is an identifier that begins with a lower case letter (never alter the case of identifiers!).
 * Block comments generally consist of one or more paragraphs built out of complete sentences, with each sentence ending in a period.
 * You should use two spaces after a sentence-ending period in multi- sentence comments, except after the final sentence.
@@ -66,3 +58,12 @@ Avoid extraneous whitespace in the following situations:
 * An inline comment is a comment on the same line as a statement. Inline comments should be separated by at least two spaces from the statement. They should start with a # and a single space.
 Reference: [PEP-8 Comments](https://www.python.org/dev/peps/pep-0008/?#comments)
 ## Documentation strings
+* Write docstrings for all public modules, functions, classes, and methods. Docstrings are not necessary for non-public methods, but you should have a comment that describes what the method does. This comment should appear after the def line.
+* Note that most importantly, the """ that ends a multiline docstring should be on a line by itself:
+  `"""Return a foobang`
+  `Optional plotz says to frobnicate the bizbaz first.`
+  `"""`
+* For one liner docstrings, please keep the closing """ on the same line.
+### Reference: [PEP-8 Documentation strings](https://www.python.org/dev/peps/pep-0008/?#documentation-strings)
+# Naming Conventions
+### Reference: [PEP-8 Naming Conventions](https://www.python.org/dev/peps/pep-0008/?#naming-conventions)
